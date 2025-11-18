@@ -1,0 +1,7 @@
+versions/
+*.log
+client/build/
+client/__pycache__/
+host/build/
+host/__pycache__/
+__pycache__/
